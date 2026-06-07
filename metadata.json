@@ -1,0 +1,6 @@
+{
+  "name": "Space Simulator",
+  "description": "An interactive 3D Space Simulator and Keplerian orbital physics playground with an integrated Gemini AI space guide.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
